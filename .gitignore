@@ -1,0 +1,19 @@
+# Cache & Environment
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+
+# Data Files (Jangan upload dataset raksasa ke GitHub)
+*.xlsx
+*.json
+*.csv
+*.zip
+*.txt
+*.ipynb
+
+# Session & Logs
+gofood_session/
+gofood_session_data/
+files/
+
